@@ -1,0 +1,14 @@
+# 대회 데이터·중간 산출물·모델은 올리지 않는다 (학습자 설문 데이터, 재배포 금지)
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.npy
+*.pkl
+*.cbm
+*.joblib
+*.xlsx
+
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
